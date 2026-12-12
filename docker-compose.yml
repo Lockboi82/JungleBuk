@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  junglebuk:
+    build: ./app
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app
+    environment:
+      - SECRET_KEY=change-this-in-production
+      - OLLAMA_URL=http://host.docker.internal:11434
+      - OLLAMA_MODEL=qwen2.5:7b
