@@ -90,34 +90,3 @@ def init_db():
     conn.close()
 
 init_db()
-
-
-def log_error(endpoint, message, detail="", user_id=None):
-    try:
-        conn = get_db()
-        eid = str(uuid.uuid4())[:8]
-        conn.execute("""INSERT INTO errors (id, user_id, endpoint, message, detail, created)
-                        VALUES (?,?,?,?,?,?)""",
-                     (eid, user_id or current_user(), endpoint, str(message)[:500], str(detail)[:2000], datetime.now().isoformat()))
-        conn.commit()
-        conn.close()
-    except Exception:
-        pass  # never let logging itself crash the app
-
-def generate_license_key():
-    return "JB-" + str(uuid.uuid4()).upper()[:8] + "-" + str(uuid.uuid4()).upper()[:4]
-
-def is_licensed(user_id=None):
-    # For self-hosted demo, allow free use. In production check licenses table.
-    if os.environ.get("REQUIRE_LICENSE", "0") != "1":
-        return True
-    uid = user_id or current_user()
-    if not uid:
-        return False
-    conn = get_db()
-    row = conn.execute("SELECT * FROM licenses WHERE user_id=? AND activated=1", (uid,)).fetchone()
-    conn.close()
-    return row is not None
-
-def hash_pw(pw):
-    return hashlib.sha256(pw.encode()).hexdigest()
