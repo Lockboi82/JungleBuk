@@ -1,24 +1,31 @@
 # Selling JungleBuk
 
-## What is now ready
-- User accounts and login (email + password, hashed)
-- SQLite database with per-user isolation
+## Pricing
+- **Self-hosted license**: $49 one-time  
+  Buyer downloads the app and runs it on their own machine with their own Ollama.
+- **Hosted**: $19/month  
+  You host a multi-user instance. Buyer gets an account; no setup required.
+
+## What is ready
+- User accounts and login
+- SQLite with per-user isolation
 - Local LLM enrichment and follow-up drafting
-- Model switcher that re-enriches the latest record
-- CSV export
+- Model switcher
+- CSV export and full JSON backup/restore
+- License key activation
+- Stripe webhook for automatic key delivery
 - Docker packaging
-- Simple landing page with checkout placeholder
+- Landing page with both pricing options
 
-## How to sell the self-hosted license
-1. Host the landing page (the `landing/index.html` file) anywhere.
-2. Create a real payment link (Stripe Payment Link, Lemon Squeezy, or Gumroad).
-3. Replace the placeholder URL in the landing page.
-4. After payment, deliver:
-   - The `app/` folder (or a zip)
-   - The short setup guide below
-5. Buyer runs it on their own machine with their own Ollama.
+## How to sell
+1. Create two Stripe Payment Links:
+   - One-time $49 for self-hosted
+   - Recurring $19/month for hosted
+2. Replace the two placeholder URLs in `public/index.html`.
+3. After a self-hosted purchase, deliver the app (GitHub zip or the completed zip) and point them to the install scripts.
+4. For hosted, create an account for the buyer on your deployed instance.
 
-## Setup guide for buyers
+## Setup guide for self-hosted buyers
 ```bash
 # 1. Install Ollama and pull a model
 ollama pull qwen2.5:7b
@@ -28,18 +35,9 @@ docker-compose up --build
 
 # or without Docker
 cd app
-pip install -r requirements.txt
+./install.sh   # or install.bat on Windows
 python app.py
 ```
 Open http://localhost:5000, create an account, and start adding records.
 
-## Pricing (matches earlier model)
-- Self-hosted license: $49 one-time
-- Optional hosted tier later: $19/month
-
-## Still manual (acceptable for first sales)
-- You fulfill the download yourself after payment
-- Support is email
-- No automatic license key yet (add later if volume grows)
-
-The product is now complete enough to take the first payments as a self-hosted tool.
+The product is ready for both one-time and monthly sales.
