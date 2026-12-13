@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JungleBuk — Quiet client dashboard</title>
+  <style>
+    :root { --ink: #0c0d0f; --bone: #eceae6; --muted: #9b9ba3; --steel: #e6e7ea; }
+    body { background: var(--ink); color: var(--bone); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; margin: 0; line-height: 1.6; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 64px 24px; }
+    h1 { font-weight: 500; font-size: 36px; letter-spacing: -0.03em; margin: 0 0 16px; }
+    .sub { color: var(--muted); font-size: 18px; margin-bottom: 40px; }
+    .pricing { display: flex; gap: 16px; margin: 32px 0; flex-wrap: wrap; }
+    .plan { background: #121316; border: 1px solid #1e1f22; padding: 24px; flex: 1; min-width: 220px; }
+    .plan h3 { margin: 0 0 8px; font-weight: 500; font-size: 18px; }
+    .plan .price { font-size: 28px; margin: 8px 0 16px; }
+    .plan .price span { font-size: 14px; color: var(--muted); }
+    .plan p { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+    button, .btn { background: var(--steel); color: var(--ink); border: none; padding: 12px 24px; font-size: 15px; cursor: pointer; text-decoration: none; display: inline-block; }
+    .btn-secondary { background: transparent; color: var(--steel); border: 1px solid #2a2b2e; }
+    ul { padding-left: 20px; color: var(--bone); }
+    li { margin: 8px 0; }
+    footer { margin-top: 64px; color: var(--muted); font-size: 13px; }
+    .download-box { background: #121316; border: 1px solid #1e1f22; padding: 24px; margin: 32px 0; }
+    .download-box h3 { margin: 0 0 8px; font-weight: 500; font-size: 18px; }
+    .download-box p { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+    .video-wrap { margin: 40px 0; text-align: center; }
+    .video-wrap video { width: 100%; max-width: 360px; border-radius: 4px; background: #000; }
+    .video-wrap p { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>JungleBuk</h1>
+    <p class="sub">A quiet dashboard for solo professionals. Clients, follow-ups, and cash visibility — with local AI that stays on your machine.</p>
+
+    <div class="video-wrap">
+      <video controls autoplay muted loop playsinline>
+        <source src="/iHk4T.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <p>Self-hosted AI. Quiet. Precise.</p>
+    </div>
+
+    <div class="video-wrap">
+      <video controls muted loop playsinline>
+        <source src="/JungleBuk_Ad_02_Personalization.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <p>Easy to personalize. Built for real work.</p>
+    </div>
+
+    <div class="pricing">
+      <div class="plan">
+        <h3>Self-hosted</h3>
+        <div class="price">$49 <span>one-time</span></div>
+        <p>Download and run on your own computer. Data never leaves your machine.</p>
+        <a class="btn" href="https://slayedsolutions.gumroad.com/l/sgvcfj" target="_blank">Buy once</a>
+      </div>
+      <div class="plan">
+        <h3>Hosted</h3>
+        <div class="price">$19 <span>/month</span></div>
+        <p>We host it for you. Same quiet dashboard, no setup required.</p>
+        <a class="btn" href="https://slayedsolutions.gumroad.com/l/pljogz" target="_blank">Subscribe</a>
+      </div>
+    </div>
+
+    <div class="download-box">
+      <h3>Demo</h3>
+      <p>A limited demo is available on GitHub for evaluation. The full app is delivered after purchase.</p>
+      <a class="btn btn-secondary" href="https://github.com/Lockboi82/JungleBuk" target="_blank">View demo on GitHub</a>
+    </div>
+
+    <h2 style="margin-top:48px; font-weight:500; font-size:20px;">What you get</h2>
+    <ul>
+      <li>Private dashboard (self-hosted or hosted)</li>
+      <li>Flexible records and follow-up queue</li>
+      <li>Local LLM enrichment and draft messages (Ollama)</li>
+      <li>Model switcher</li>
+      <li>CSV export and full JSON backup</li>
+      <li>Your data stays under your control</li>
+    </ul>
+
+    <footer>
+      JungleBuk · Editorial quiet tools · Data stays local
+    </footer>
+  </div>
+</body>
+</html>
