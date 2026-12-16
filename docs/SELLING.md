@@ -1,5 +1,7 @@
 # Selling JungleBuk
 
+![JungleBuk Logo](../public/logo.jpg)
+
 ## Pricing
 - **Self-hosted license**: $49 one-time  
   Buyer receives the full app after purchase and runs it on their own machine.
@@ -16,6 +18,7 @@
 - Stripe webhook (optional; Gumroad is the current checkout)
 - Docker packaging
 - Landing page with both pricing options and Gumroad links
+- Branded email templates for welcome and license delivery
 
 ## Delivery
 - **Do not** give away the full app for free.

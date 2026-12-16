@@ -1,10 +1,13 @@
 # JungleBuk — Product Completeness Update
 
+![JungleBuk Logo](../public/logo.jpg)
+
 ## Added
 - **License keys**: Activation endpoint and UI. Self-hosted use remains free by default. Set `REQUIRE_LICENSE=1` to enforce keys.
 - **Backup & Restore**: Full JSON backup download and restore from the dashboard (beyond CSV).
 - **One-click installers**: `install.sh` (macOS/Linux) and `install.bat` (Windows).
 - **Edge-case handling**: Restore validates the file; license activation is logged; existing error logging remains.
+- **Email templates**: Welcome and license-key emails with official branding (see `app/templates/emails/`).
 
 ## Still manual (acceptable for first sales)
 - Real Stripe checkout still needs your live payment link (placeholder remains).
