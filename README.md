@@ -1,5 +1,7 @@
 # JungleBuk
 
+![JungleBuk Logo](public/logo.jpg)
+
 Quiet client dashboard for solo professionals.  
 Local AI enrichment, follow-up drafting, and cash visibility — data stays on your machine.
 
