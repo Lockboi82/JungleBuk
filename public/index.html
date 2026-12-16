@@ -6,7 +6,7 @@
   <title>JungleBuk — Quiet client dashboard</title>
   <link rel="icon" type="image/jpeg" href="/logo.jpg">
   <style>
-    :root { --ink: #0c0d0f; --bone: #eceae6; --muted: #9b9ba3; --steel: #e6e7ea; }
+    :root { --ink: #0c0d0f; --bone: #eceae6; --muted: #9b9ba3; --steel: #e6e7ea; --accent: #f5c542; }
     * { box-sizing: border-box; }
     html, body { margin: 0; padding: 0; }
     body {
@@ -46,6 +46,15 @@
     .summary p { margin: 0; color: var(--bone); font-size: 15px; line-height: 1.7; }
     .summary a { color: var(--steel); text-decoration: none; }
     .summary a:hover { text-decoration: underline; }
+    .summary a.bgc-link {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .summary a.bgc-link:hover {
+      color: #ffe08a;
+    }
     .pricing { display: flex; gap: 16px; margin: 32px 0; flex-wrap: wrap; }
     .plan { background: rgba(18, 19, 22, 0.92); border: 1px solid #1e1f22; padding: 24px; flex: 1; min-width: 220px; }
     .plan h3 { margin: 0 0 8px; font-weight: 500; font-size: 18px; }
@@ -83,7 +92,7 @@
     <p class="sub">A quiet dashboard for business owners. Clients, follow-ups, and cash visibility — with local AI that stays on your machine.</p>
 
     <div class="summary">
-      <p>JungleBuk keeps your clients, follow-ups, and cash in one private place that runs on your own computer. It helps you stay on top of who needs a response, drafts messages for you, and keeps your records organized — without sending your data to someone else. You can shape it to fit how you work, whether you’re a solo operator or running a small team. A portion of proceeds supports <a href="https://www.wearebgc.org/give" target="_blank" rel="noopener">Boys &amp; Girls Clubs of America</a>.</p>
+      <p>JungleBuk keeps your clients, follow-ups, and cash in one private place that runs on your own computer. It helps you stay on top of who needs a response, drafts messages for you, and keeps your records organized — without sending your data to someone else. You can shape it to fit how you work, whether you’re a solo operator or running a small team. A portion of proceeds supports <a class="bgc-link" href="https://www.wearebgc.org/give" target="_blank" rel="noopener">Boys &amp; Girls Clubs of America</a>.</p>
     </div>
 
     <div class="video-wrap">
