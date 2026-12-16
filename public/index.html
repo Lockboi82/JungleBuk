@@ -14,7 +14,6 @@
       line-height: 1.6;
       background: #0c0d0f;
     }
-    /* Fixed background layer — works on mobile and desktop */
     .parallax-bg {
       position: fixed;
       top: 0;
@@ -23,7 +22,6 @@
       height: 100%;
       background: url('/panther-eyes.jpg') center center / cover no-repeat;
       z-index: -1;
-      /* Slight scale helps avoid edge gaps on some mobile browsers */
       transform: scale(1.05);
     }
     .wrap {
@@ -36,7 +34,15 @@
       min-height: 100vh;
     }
     h1 { font-weight: 500; font-size: 36px; letter-spacing: -0.03em; margin: 0 0 16px; }
-    .sub { color: var(--muted); font-size: 18px; margin-bottom: 40px; }
+    .sub { color: var(--muted); font-size: 18px; margin-bottom: 32px; }
+    .summary {
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #1e1f22;
+    }
+    .summary h2 { font-weight: 500; font-size: 18px; margin: 0 0 8px; }
+    .summary p { margin: 0 0 16px; color: var(--bone); font-size: 15px; }
+    .summary p:last-child { margin-bottom: 0; color: var(--muted); font-size: 14px; }
     .pricing { display: flex; gap: 16px; margin: 32px 0; flex-wrap: wrap; }
     .plan { background: rgba(18, 19, 22, 0.92); border: 1px solid #1e1f22; padding: 24px; flex: 1; min-width: 220px; }
     .plan h3 { margin: 0 0 8px; font-weight: 500; font-size: 18px; }
@@ -66,7 +72,18 @@
   <div class="parallax-bg" aria-hidden="true"></div>
   <div class="wrap">
     <h1>JungleBuk</h1>
-    <p class="sub">A quiet dashboard for solo professionals. Clients, follow-ups, and cash visibility — with local AI that stays on your machine.</p>
+    <p class="sub">A quiet dashboard for business owners. Clients, follow-ups, and cash visibility — with local AI that stays on your machine.</p>
+
+    <div class="summary">
+      <h2>Purpose</h2>
+      <p>JungleBuk gives solo professionals and business owners a private place to track clients, follow-ups, and cash — without handing data to a third-party cloud.</p>
+
+      <h2>What it does</h2>
+      <p>It keeps flexible records, surfaces follow-ups, and uses a local AI (Ollama) to draft messages and enrich entries. You can switch models, customize fields, and export everything. Self-hosted or hosted.</p>
+
+      <h2>Proceeds</h2>
+      <p>A portion of proceeds supports local wildlife conservation.</p>
+    </div>
 
     <div class="video-wrap">
       <video controls autoplay muted loop playsinline>
